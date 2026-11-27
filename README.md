@@ -1,7 +1,5 @@
 # Three-Tier Campus Network (Cisco Packet Tracer)
 
-# Three-Tier Campus Network | Cisco Packet Tracer
-
 Designed, configured and verified a fully redundant core / distribution / access network with 24 PCs across three VLANs. Every layer has a backup path, and hosts keep their default gateway if a distribution switch fails.
 
 **Built:** VLANs and 802.1Q trunking · SVI inter-VLAN routing · HSRP gateway redundancy · Rapid PVST+ with PortFast and BPDU guard · single-area OSPF · VLSM subnetting (/28 and /30) · DHCP pools
