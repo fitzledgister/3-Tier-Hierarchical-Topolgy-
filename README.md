@@ -10,7 +10,7 @@ Designed, configured and verified a fully redundant core / distribution / access
 
 **Verified:** end-to-end connectivity across all VLANs, OSPF equal-cost paths, HSRP active/standby roles, and spanning-tree root placement
 
-[Configs, screenshots and verification](OVERVIEW.md)
+[Configs, screenshots and verification](ooverview.md)
 
 [View the full project overview: (OVERVIEW.md)
 <img width="1085" height="765" alt="Screenshot 2026-11-27 133120" src="https://github.com/user-attachments/assets/acf9ead4-665b-4e63-b4ab-71faafa8826b" />
